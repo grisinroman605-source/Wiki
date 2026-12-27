@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Database
+*.sqlite3
+*.db
+
+# Android
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# C#
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Windows
+Thumbs.db
+Desktop.ini
+# Private credentials
+ADMIN_ACCESS.txt
+RECOVERY_NOTES.md
